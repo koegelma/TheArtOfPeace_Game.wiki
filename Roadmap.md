@@ -12,7 +12,7 @@ To be included in the prototype:
 * hand model with animations (for trigger, grip etc)
 * testing networking/multiplayer capabilities
 
-## **Phase 2: System for core system systems (System):**
+## **Phase 2: Core Systems:**
 * shader
 * mana system
 * fluid movement to cast spells, cancel if abrupt
