@@ -21,7 +21,7 @@ To be included in the prototype:
 * Element system (code)
 * player movement (if we actually want it) / walkable ground
 
-## **Phase 3: asset/content creation**
+## **Phase 3: Asset/content creation**
 * Maps/Leveldesign
 * Gamedesign: differentiate between elements (different martial arts / styles)
 * Catalogue of Spells with corresponding movements
