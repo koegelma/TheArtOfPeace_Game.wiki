@@ -31,6 +31,6 @@ To be included in the prototype:
 ## **Phase 4: Testing & fixing**
 
 
-## **Phase 5: **
+## **Phase 5:**
 * menu and settings
 * support for different vr-devices
