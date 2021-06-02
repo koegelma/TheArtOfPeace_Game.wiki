@@ -2,13 +2,13 @@ To be included in the prototype:
 
 ## **Phase 1: Proof of concept:**
 * [x] VR-Framework (Unity XR) 
-* [x] get device data from VR peripherals 
-* [x] implementation of code to track movement 
-* [x] triggering Spells with device movement 
-* [x] managing cooldowns and states 
+* [x] Get device data from VR peripherals 
+* [x] Implementation of code to track movement 
+* [x] Triggering Spells with device movement 
+* [x] Managing cooldowns and states 
 * [x] Damageable Component for GameObjects (Objects/Players can be damaged) 
-* [ ] hand model with animations (for trigger, grip etc) 
-* [x] testing networking/multiplayer capabilities 
+* [ ] Hand model with animations (for trigger, grip etc) 
+* [x] Testing networking/multiplayer capabilities 
 
 ## **Phase 2: Core Systems:**
 * [ ] Shader 
