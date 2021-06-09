@@ -7,7 +7,7 @@ To be included in the prototype:
 * [x] Triggering Spells with device movement 
 * [x] Managing cooldowns and states 
 * [x] Damageable Component for GameObjects (Objects/Players can be damaged) 
-* [ ] Hand model with animations (for trigger, grip etc) 
+* [x] Hand model with animations (for trigger, grip etc) 
 * [x] Testing networking/multiplayer capabilities 
 
 ## **Phase 2: Core Systems:**
