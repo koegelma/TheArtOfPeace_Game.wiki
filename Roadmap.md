@@ -10,14 +10,17 @@ To be included in the prototype:
 * [x] Hand model with animations (for trigger, grip etc) 
 * [x] Testing networking/multiplayer capabilities 
 
-## **Phase 2: Core Systems:**
-* [ ] Shader 
-* [x] Mana system 
+## **Phase 2: Core Systems:** (Spell system needs revamp)
+* [x] Shader 
+* [x] (Mana system) 
 * [x] Fluid movement to cast spells, cancel if abrupt 
+* [ ] Orb Physics
+* [ ] Orb Aim Assist
+* [ ] Orb Control
 * [ ] Basic Enemy AI 
-* [ ] Add 3 more spells (regain mana spell included) 
-* [ ] Element system (code) 
-* [ ] Player movement (if we actually want it) / walkable ground 
+* [ ] (Add 3 more spells)
+* [ ] (Element system (code))
+* [ ] (Player movement (if we actually want it) / walkable ground)
 
 ## **Phase 3: Asset/content creation**
 * [ ] Maps/Leveldesign 
