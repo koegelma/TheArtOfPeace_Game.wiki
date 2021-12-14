@@ -14,10 +14,10 @@ To be included in the prototype:
 * [x] Shader 
 * [x] (Mana system) 
 * [x] Fluid movement to cast spells, cancel if abrupt 
-* [ ] Orb Physics
-* [ ] Orb Aim Assist
-* [ ] Orb Control
-* [ ] Basic Enemy AI 
+* [x] Orb Physics
+* [x] Orb Aim Assist
+* [x] Orb Control
+* [x] Basic Enemy AI 
 * [ ] (Add 3 more spells)
 * [ ] (Element system (code))
 * [ ] (Player movement (if we actually want it) / walkable ground)
